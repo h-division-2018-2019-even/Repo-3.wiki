@@ -51,24 +51,46 @@ The bot has a start and stop button. When the user presses start, the robot star
 Details about the bot is in the form of pdf and can be accessed from the url mentioned below.
 <http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf>
 
+### Citations
+[1.] _Company Nevon Solutions Pvt.Ltd_, <https://nevonprojects.com/automatic-seed-sowing-robot/> 
+
+[2.] _Author: Randy Sarafon_; _Article Title: Seed spreading robot_; Link: <https://www.instructables.com/id/Seed-Spreading-Robot/>
 
 ### References
 Links of components used in various DIYs and direct solutions:
+
 [1] <https://en.wikipedia.org/wiki/Bearing_(mechanical)>
+
 [2] <https://en.wikipedia.org/wiki/Screw>
+
 [3] <https://en.wikipedia.org/wiki/DC_motor>
+
 [4] <https://en.wikipedia.org/wiki/Chain>
+
 [5] <https://en.wikipedia.org/wiki/Shaft_(mechanical_engineering)>
+
 [6] <https://en.wikipedia.org/wiki/Funnel>
+
 [7] <https://en.wikipedia.org/wiki/Sprocket>
+
 [8] <https://en.wikipedia.org/wiki/Mechanical_joint>
+
 [9] <https://www.robotshop.com/en/lynxmotion-tri-track-chassis-kit.html>
+
 [10] <https://www.adafruit.com/product> 
+
 [11] <http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield>, <https://store.arduino.cc/usa/arduino-motor-shield-rev3>  
+
 [12] <https://www.parallax.com/product/28015>, <https://www.baumer.com/it/en/product-overview/distance-measurement/ultrasonic-distance-sensors/c/290>
+
 [13] <https://www.superdroidrobots.com/shop/item.aspx/hs-805bb-mega-torque-1-4-scale-servo/670/>
+
 [14] <https://www.slideshare.net/wdfpbcwonderfulpcb/the-principle-of-printed-circuit-boards>
+
 [15] <https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator>
+
 [16] <https://en.wikipedia.org/wiki/Heat_sink>
+
 [17] <https://en.wikipedia.org/wiki/Thermal_grease>
+
 [18] <https://en.wikipedia.org/wiki/Capacitor>
