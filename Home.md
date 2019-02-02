@@ -19,24 +19,24 @@ It is a DIY project(the component used are mentioned below). The absence of such
 |Sl. No|Components|Mechanism|Links|
 |------|----------|---------|-----|
 |      |Electrical/Mechanical|Principle Identified|     |
-|1|Bearings|Bearings constrain the relative motion to only desired motion|https://en.wikipedia.org/wiki/Bearing_(mechanical)|
-|2|Screws|Screws are used to fasten materials by digging in and wedging into a material when turned, while the thread cuts grooves in the fastened material that may help pull fastened materials together and prevent pull-out|https://en.wikipedia.org/wiki/Screw|
-|3|12V DC Motor|A dc motor converts dc electrical energy to mechanical energy|https://en.wikipedia.org/wiki/DC_motor|
-|4|Chain|Chain follows the principle of linking of the treads to form a movable structure to affiliate movement|https://en.wikipedia.org/wiki/Chain|
-|5|Shaft|A shaft is a rotating machine element, usually circular in cross section, which is used to transmit power from one part to another|https://en.wikipedia.org/wiki/Shaft_(mechanical_engineering)|
-|6|Funnel|A funnel is a tube or pipe that is wide at the top and narrow at the bottom, used for guiding liquid or powder into a small opening.|https://en.wikipedia.org/wiki/Funnel|
-|7|Sprockets|A sprocket[1] or sprocket-wheel[2] is a profiled wheel with teeth, or cogs|https://en.wikipedia.org/wiki/Sprocket|
-|8|Joints|A mechanical joint is a section of a machine which is used to connect one or more mechanical part to another|https://en.wikipedia.org/wiki/Mechanical_joint|
-|9|Tread||https://www.robotshop.com/en/lynxmotion-tri-track-chassis-kit.html|
-|10|ADAFRUIT METRO 328 FULLY ASSEMBLED - ARDUINO IDE|ADAFRUIT METRO 328 is a tiny, breadboard-friendly development board that is easy to use and hacker friendly. Metro Mini can be programmed with the Arduino IDE|https://www.adafruit.com/product|
-|11|Arduino Motor Shield|This arduino driver lets the user make use of a DC motor in the circuit.|https://store.arduino.cc/usa/arduino-motor-shield-rev3|https://store.arduino.cc/usa/arduino-motor-shield-rev3, http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield|
-|12|PING Ultrasonic Distance Sensor|These sensors use ultrasonic sound signal to precisely measure distance.|https://www.parallax.com/product/28015, https://www.baumer.com/it/en/product-overview/distance-measurement/ultrasonic-distance-sensors/c/290|
-|13|HS-805BB Mega Torque 1/4 Scale Servo|This servo motor is a powerful machine that produces enormous torque for such DIY projects|https://www.superdroidrobots.com/shop/item.aspx/hs-805bb-mega-torque-1-4-scale-servo/670/|
-|14|Multipurpose PCB|The circuit board is the basic component of the system which lets the connections be made and work properly|https://www.slideshare.net/wdfpbcwonderfulpcb/the-principle-of-printed-circuit-boards|
-|15|7805 voltage regulator|A voltage regulator is designed to maintain a constant voltage in the system|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator|
-|16|Heat Sink|A substance which absorbs excess heat and keeps the system at room temperature|https://en.wikipedia.org/wiki/Heat_sink|
-|17|Thermal Grease|A substance which allows heat only to pass trough it|https://en.wikipedia.org/wiki/Thermal_grease|
-|18|Capacitors(10 microfarad and 0.1 microfarad)|A capacitor is a passive device which stores energy in the form of charges|https://en.wikipedia.org/wiki/Capacitor|
+|1|Bearings|Bearings constrain the relative motion to only desired motion|[1]|
+|2|Screws|Screws are used to fasten materials by digging in and wedging into a material when turned, while the thread cuts grooves in the fastened material that may help pull fastened materials together and prevent pull-out|[2]|
+|3|12V DC Motor|A dc motor converts dc electrical energy to mechanical energy|[3]|
+|4|Chain|Chain follows the principle of linking of the treads to form a movable structure to affiliate movement|[4]|
+|5|Shaft|A shaft is a rotating machine element, usually circular in cross section, which is used to transmit power from one part to another|[5]|
+|6|Funnel|A funnel is a tube or pipe that is wide at the top and narrow at the bottom, used for guiding liquid or powder into a small opening.|[6]|
+|7|Sprockets|A sprocket[1] or sprocket-wheel[2] is a profiled wheel with teeth, or cogs|[7]|
+|8|Joints|A mechanical joint is a section of a machine which is used to connect one or more mechanical part to another|[8]|
+|9|Tread||[9]|
+|10|ADAFRUIT METRO 328 FULLY ASSEMBLED - ARDUINO IDE|ADAFRUIT METRO 328 is a tiny, breadboard-friendly development board that is easy to use and hacker friendly. Metro Mini can be programmed with the Arduino IDE|[10]|
+|11|Arduino Motor Shield|This arduino driver lets the user make use of a DC motor in the circuit.|https://store.arduino.cc/usa/arduino-motor-shield-rev3|[11]|
+|12|PING Ultrasonic Distance Sensor|These sensors use ultrasonic sound signal to precisely measure distance.|[12]|
+|13|HS-805BB Mega Torque 1/4 Scale Servo|This servo motor is a powerful machine that produces enormous torque for such DIY projects|[13]|
+|14|Multipurpose PCB|The circuit board is the basic component of the system which lets the connections be made and work properly|[14]|
+|15|7805 voltage regulator|A voltage regulator is designed to maintain a constant voltage in the system|[15]|
+|16|Heat Sink|A substance which absorbs excess heat and keeps the system at room temperature|[16]|
+|17|Thermal Grease|A substance which allows heat only to pass trough it|[17]|
+|18|Capacitors(10 microfarad and 0.1 microfarad)|A capacitor is a passive device which stores energy in the form of charges|[18]|
 
 ## Direct Solutions
 
@@ -51,8 +51,24 @@ The bot has a start and stop button. When the user presses start, the robot star
 Details about the bot is in the form of pdf and can be accessed from the url mentioned below.
 <http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf>
 
- 
- 
 
-   
-
+### References
+Links of components used in various DIYs and direct solutions:
+[1] <https://en.wikipedia.org/wiki/Bearing_(mechanical)>
+[2] <https://en.wikipedia.org/wiki/Screw>
+[3] <https://en.wikipedia.org/wiki/DC_motor>
+[4] <https://en.wikipedia.org/wiki/Chain>
+[5] <https://en.wikipedia.org/wiki/Shaft_(mechanical_engineering)>
+[6] <https://en.wikipedia.org/wiki/Funnel>
+[7] <https://en.wikipedia.org/wiki/Sprocket>
+[8] <https://en.wikipedia.org/wiki/Mechanical_joint>
+[9] <https://www.robotshop.com/en/lynxmotion-tri-track-chassis-kit.html>
+[10] <https://www.adafruit.com/product> 
+[11] <http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield>, <https://store.arduino.cc/usa/arduino-motor-shield-rev3>  
+[12] <https://www.parallax.com/product/28015>, <https://www.baumer.com/it/en/product-overview/distance-measurement/ultrasonic-distance-sensors/c/290>
+[13] <https://www.superdroidrobots.com/shop/item.aspx/hs-805bb-mega-torque-1-4-scale-servo/670/>
+[14] <https://www.slideshare.net/wdfpbcwonderfulpcb/the-principle-of-printed-circuit-boards>
+[15] <https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator>
+[16] <https://en.wikipedia.org/wiki/Heat_sink>
+[17] <https://en.wikipedia.org/wiki/Thermal_grease>
+[18] <https://en.wikipedia.org/wiki/Capacitor>
