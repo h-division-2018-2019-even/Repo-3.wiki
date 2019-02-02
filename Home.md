@@ -49,12 +49,14 @@ The details can be accesed thrugh this url: https://nevonprojects.com/automatic-
 This bot was proposed by the C.S.E Dept. of Theem College of Engineering.
 The bot has a start and stop button. When the user presses start, the robot starts moving in the forward motion after few distance units it stops and then it starts drilling with the help of a drilling mechanism. After this process, there’s a Solenoid valve arrangement through which the seeds are being dispensed in the soil.This same procedure continues until the user does not switches off the circuit. Drilling process is done with DC motor and seed dropping in land is done with the help of a two port solenoid valve. All these process are displayed on LCD.
 Details about the bot is in the form of pdf and can be accessed from the url mentioned below.
-<http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf>
+[3.]
 
 ### Citations
-[1.] _Company Nevon Solutions Pvt.Ltd_, <https://nevonprojects.com/automatic-seed-sowing-robot/> 
+[1.] _Company Nevon Solutions Pvt.Ltd_; Link: <https://nevonprojects.com/automatic-seed-sowing-robot/> 
 
 [2.] _Author: Randy Sarafon_; _Article Title: Seed spreading robot_; Link: <https://www.instructables.com/id/Seed-Spreading-Robot/>
+
+[3.] _Authors: Abdulrahman,  Mangesh Koli,  Umesh Kori,  Ahmadakbar Department of Computer Science and Engineering Theem College of Engineering Boisar (east), District Palghar Maharashtra – India_;  _Article Title: Seed Sowing Robot_;  _Source Title: IJCST Journal_;  _Volume and Issue: Vol 5, Issue 2_;  _Published in: May-Apr 2017_; Link: <http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf> 
 
 ### References
 Links of components used in various DIYs and direct solutions:
