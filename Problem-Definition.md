@@ -1,0 +1,31 @@
+# Case Study
+## 1. Need Statement: Seed Sowing Robot
+## 2. Designers: Team 3
+## 3. Client: KLE Tech
+## 4. Users: Farmers and Gardeners(Age Group: Adults)
+**Questions such as..**|**This Question helps the designer to.**
+-|-
+1.Where is the machine used(garden or farm)?|Client’s objective.                                                                       
+2.Which age group of persons should be able to use it ? 
+3.What are the other additional features expected?
+1.what should be the dimensions of machine ?|Constrains
+2.what should be the weight of machine?
+3.what should be the cost of machine?
+4.How many hours should it work in one charge?
+1.Should it be more interactive with user ?|Functions
+2.Should it water the soul after sowing the seeds?
+
+**Observations from Lit.Survey**|**Requirements**
+-|-
+1.Client would like to carry it|The weight of system should not exceed 7Kg. 
+2.Farmers and Gardeners both use it|It should work in fields as well as gardens.
+3.The product should be considered by the customers |The cost should not exceed Rs.4000
+4.It should work for seamlessly for longer hours. |It should work for a minimum of 3hrs.
+
+## LIST OF DESIGN OBJECTIVES 
+
+### 1. It should be easy to carry and light weight.
+### 2. It should not harm the users.
+### 3. It should be affordable.
+### 4. Machine must be able to work in any type of land.
+
