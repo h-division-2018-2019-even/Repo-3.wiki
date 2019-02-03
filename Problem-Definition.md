@@ -31,5 +31,5 @@
 4. Machine must be able to work in any type of land.
 
 ## Problem Statement
-There is a need to build a seed sowing root that facilitates gardeners and farmers to sows seeds by excavating a little, covers the soil back on the seeds, waters them accordingly, is cost and user friendly and light weighted as well, durable, and sustainable in any kind of land, works seamlessly for a minimum of 3 hours.     
+There is a need to build a seed sowing root that facilitates gardeners and farmers to sows seeds by excavating a little, covers the soil back on the seeds, waters them accordingly, is cost and user friendly and light weighted as well(less than 7 kgs), durable, and sustainable in any kind of land, works seamlessly for a minimum of 3 hours.     
 
