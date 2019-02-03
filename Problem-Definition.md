@@ -3,6 +3,7 @@
 2. Designers: Team 3
 3. Client: KLE Tech
 4. Users: Farmers and Gardeners(Age Group: Adults)
+
 **Questions such as..**|**This Question helps the designer to.**
 -|-
 1.Where is the machine used(garden or farm)?|Client’s objective.                                                                       
