@@ -1,8 +1,9 @@
 # Seed Sowing Bot
 Agriculture is the major sector in the world that plays a vital role in developing the economy of a nation. Agro technology is the process of implementing the recent technologies to develop the crops that are being produced. This improves the efficiency of the crop.
-The need statement that we have chose is Seed Sowing Bot. A seed sowing bot used in agriculture industry for sowing seeds in a farm. 
-Need for such a bot: Sowing seed in a farm is one of the most tedious and time consuming task for a farmer. To make this task easy and less time consuming, there is a need for a alternate solution. Advancements in agriculture technologies leads to a rural change that is much required in such a competing world. India being a agriculture land has to look after its ancestral profession by motivating such developments by engineers. 
-There have been many attempts to make seed sowing a butter-smooth task for farmers by many problem solvers of the engineers society. 
+The need statement that we have chosen is Seed Sowing Bot. A seed sowing bot used in agriculture industry for sowing seeds in a farm. 
+
+Need for such a bot: Sowing seed in a farm is one of the most tedious and time consuming task for a farmer. To make this task easy and less time consuming, there is a need for an alternate. the advancements in agricultural technologies leads to a change in rural society that is much required in such a competing world. India, being a agriculture land has to look after its ancestral profession by motivating such developments by engineers. 
+There have been many attempts to make seed sowing a butter-smooth task for farmers by many problem solvers of the engineer's society. 
 Here are some of the  solutions: 
 ![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg)
 Fig 1. Seed Sowing bot by Nevon Projects[1.]
@@ -50,6 +51,12 @@ This bot was proposed by the C.S.E Dept. of Theem College of Engineering.
 The bot has a start and stop button. When the user presses start, the robot starts moving in the forward motion after few distance units it stops and then it starts drilling with the help of a drilling mechanism. After this process, there’s a Solenoid valve arrangement through which the seeds are being dispensed in the soil.This same procedure continues until the user does not switches off the circuit. Drilling process is done with DC motor and seed dropping in land is done with the help of a two port solenoid valve. All these process are displayed on LCD.
 Details about the bot is in the form of pdf and can be accessed from the url mentioned below.
 [3.]
+
+### Cost of the existing DIY projects:
+
+1. The cost of the DIY kit by Nevon Projects is around Rs.20000. 
+
+Estimated cost of our project is less than Rs.4000 
 
 ### Citations
 [1.] _Company Nevon Solutions Pvt.Ltd_; Link: <https://nevonprojects.com/automatic-seed-sowing-robot/> 
