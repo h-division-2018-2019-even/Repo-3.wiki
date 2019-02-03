@@ -23,10 +23,13 @@
 3.The product should be considered by the customers |The cost should not exceed Rs.4000
 4.It should work for seamlessly for longer hours. |It should work for a minimum of 3hrs.
 
-## LIST OF DESIGN OBJECTIVES 
+## List of Design Objectives 
 
 1. It should be easy to carry and light weight.
 2. It should not harm the users.
 3. It should be affordable.
 4. Machine must be able to work in any type of land.
+
+## Problem Statement
+There is a need to build a seed sowing root that facilitates gardeners and farmers to sows seeds by excavating a little, covers the soil back on the seeds, waters them accordingly, is cost and user friendly and light weighted as well, durable, and sustainable in any kind of land, works seamlessly for a minimum of 3 hours.     
 
