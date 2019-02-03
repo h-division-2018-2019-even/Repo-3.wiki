@@ -1,8 +1,8 @@
 # Case Study
-## 1. Need Statement: Seed Sowing Robot
-## 2. Designers: Team 3
-## 3. Client: KLE Tech
-## 4. Users: Farmers and Gardeners(Age Group: Adults)
+1. Need Statement: Seed Sowing Robot
+2. Designers: Team 3
+3. Client: KLE Tech
+4. Users: Farmers and Gardeners(Age Group: Adults)
 **Questions such as..**|**This Question helps the designer to.**
 -|-
 1.Where is the machine used(garden or farm)?|Client’s objective.                                                                       
@@ -24,8 +24,8 @@
 
 ## LIST OF DESIGN OBJECTIVES 
 
-### 1. It should be easy to carry and light weight.
-### 2. It should not harm the users.
-### 3. It should be affordable.
-### 4. Machine must be able to work in any type of land.
+1. It should be easy to carry and light weight.
+2. It should not harm the users.
+3. It should be affordable.
+4. Machine must be able to work in any type of land.
 
