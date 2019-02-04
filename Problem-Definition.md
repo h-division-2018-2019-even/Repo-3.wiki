@@ -23,7 +23,7 @@
 
 **Observations from Lit.Survey**|**Requirements**
 -|-
-1.Client would like to carry it|The weight of system should not exceed 7Kg. 
+1.Client would like to carry it|The weight of system should not exceed 3Kg. 
 2.Farmers and Gardeners both use it|It should work in fields as well as gardens.
 3.The product should be considered by the customers |The cost should not exceed Rs.4000
 4.It should work for seamlessly for longer hours. |It should work for a minimum of 3hrs.
