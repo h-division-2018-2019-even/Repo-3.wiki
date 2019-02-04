@@ -18,7 +18,7 @@
 1.Where is the machine used(garden or farm)?|Both|Client’s objective                                                                       
 2.Which age group of persons should be able to use it?|15 and above
 3.What are the other additional features expected?|Moisture Detection
-1.what should be the dimensions of machine ?|1.5ft*1.5ft*1ft(length*width*height)|Constraints
+1.what should be the dimensions of machine ?|1.5ft x 1.5ft x 1ft(length*width*height)|Constraints
 2.what should be the weight of machine?|3kg
 3.what should be the cost of machine?|4000 rs
 4.How many hours should it work in one charge?|3 Hours
