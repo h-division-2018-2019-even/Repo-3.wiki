@@ -35,7 +35,7 @@
 3. It should be durable.
 4. It should not harm the users.
 5. It should be quick and agile.
-5. It should be be able to work in any type of land.
+5. It should be environment friendly.
 
 ## Pair-wise Comparison Chart(PCC)
 **Objectives** |**User Friendly** |**Portable**| **Durability**| **Safety**| **Speed**| **Environment Friendly** |**TOTAL** 
