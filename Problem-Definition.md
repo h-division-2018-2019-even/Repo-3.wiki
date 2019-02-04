@@ -43,7 +43,6 @@
 **Environment Friendly** |0 |0 |0 |0 |0 |**** |0 
 
 ## List of Design Objectives 
-
 1. It should be user friendly.
 2. It should be easy to carry and light weight.
 3. It should not harm the users.
@@ -63,6 +62,7 @@ There is a need to build a seed sowing robot that is, user friendly, light weigh
 ## List of functions
 1. Excavation - 2 to 3 inches deep and 6 inches wide.
 2. Watering of seeds - Watering needs to be done.
+
 ## Problem Statement 1.3
-There is a need to design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water them. The bot is user friendly, portable and light weight(less than 3kg), safe and shock proof. It should sow seeds with agility and is environment friendly. It should cost less than Rs.4000 and works at a stretch for 3 hours.     
+There is a need to design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water them. The bot is user friendly, portable, light weight(less than 3kg), safe and shock proof. It should sow seeds with agility and should be environment friendly. It should cost less than Rs.4000 and works at a stretch for 3 hours.     
 
