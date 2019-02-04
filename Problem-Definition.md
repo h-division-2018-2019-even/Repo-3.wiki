@@ -1,6 +1,11 @@
 # Case Study
 1. Need Statement: Seed Sowing Robot
 2. Designers: Team 3
+1) Aditya Anand - 816
+2) Abhishek Sawkar - 844
+3) Ajit Sakri - 854
+4) Aniketh Joshi - 862 
+
 3. Client: KLE Tech
 4. Users: Farmers and Gardeners(Age Group: Adults)
 
@@ -25,12 +30,14 @@
 
 ## List of Design Objectives 
 
-1. It should be easy to carry and light weight.
-2. It should not harm the users.
-3. It should be affordable.
-4. Machine must be able to work in any type of land.
+1. It should be user friendly.
+2. It should be easy to carry and light weight.
+3. It should be durable.
+4. It should not harm the users.
+5. It should be quick and agile.
+5. It should be be able to work in any type of land.
 
-## Pair-wise Comparision Chart(PCC)
+## Pair-wise Comparison Chart(PCC)
 **Objectives** |**User Friendly** |**Portable**| **Durability**| **Safety**| **Speed**| **Environment Friendly** |**TOTAL** 
 -|-|-|-|-|-|-|-
 **User Friendly** |**** |1 |0 |0 |0 |1 |2 
