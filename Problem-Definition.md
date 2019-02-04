@@ -33,12 +33,12 @@
 ## Pair-wise Comparision Chart(PCC)
 **Objectives** |**USER FRIENDLY** |**PORTABLE**| **DURABILITY**| **SAFETY**| **SPEED**| **Environment Friendly** |**TOTAL** 
 -|-|-|-|-|-|-|-
-USER FRIENDLY |**** |1 |0 |0 |0 |1 |2 
-PORTABLE |0 |**** |0 |0 |0 |1 |2 
-DURABILITY |1 |1 |**** |1 |1 |1 |5 
-SAFETY |1 |1 |0 |**** |0 |1 |3 
-SPEED |1 |1 |0 |1 |**** |1 |4 
-Environment Friendly |0 |0 |0 |0 |0 |**** |0 
+**User Friendly** |**** |1 |0 |0 |0 |1 |2 
+**Portable** |0 |**** |0 |0 |0 |1 |2 
+**Durability** |1 |1 |**** |1 |1 |1 |5 
+**Safety** |1 |1 |0 |**** |0 |1 |3 
+**Speed** |1 |1 |0 |1 |**** |1 |4 
+**Environment Friendly** |0 |0 |0 |0 |0 |**** |0 
 
 ## Problem Statement
 There is a need to build a seed sowing root that facilitates gardeners and farmers to sows seeds by excavating a little, covers the soil back on the seeds, waters them accordingly, is cost and user friendly and light weighted as well(less than 7 kgs), durable, and sustainable in any kind of land, works seamlessly for a minimum of 3 hours.     
