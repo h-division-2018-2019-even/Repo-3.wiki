@@ -15,15 +15,15 @@
 
 **Questions such as..**|**Answers**|**This Question helps the designer to.**
 -|-|-
-1.Where is the machine used(garden or farm)?|Both|Client’s objective                                                                       
-2.Which age group of persons should be able to use it?|15 and above
-3.What are the other additional features expected?|Moisture Detection
-1.what should be the dimensions of machine ?|1.5ft x 1.5ft x 1ft(length x width x height)|Constraints
-2.what should be the weight of machine?|3kg
-3.what should be the cost of machine?|4000 rs
-4.How many hours should it work in one charge?|3 Hours
-1.What should be the excavation depth and width?|2 to 3 inches deep and 6 inches wide|Functions
-2.Should it water the soil after sowing the seeds?||Yes
+1. Where is the machine used(garden or farm)?|Both|Client’s objective                                                                       
+2. Which age group of persons should be able to use it?|15 and above
+3. What are the other additional features expected?|Moisture Detection
+1. What should be the dimensions of machine ?|1.5ft x 1.5ft x 1ft(length x width x height)|Constraints
+2. What should be the weight of machine?|3kg
+3. What should be the cost of machine?|4000 rs
+4. How many hours should it work in one charge?|3 Hours
+1. What should be the excavation depth and width?|2 to 3 inches deep and 6 inches wide|Functions
+2. Should it water the soil after sowing the seeds?||Yes
 
 **Observations from Lit.Survey**|**Requirements**
 -|-
