@@ -33,14 +33,14 @@
 4.It should work for seamlessly for longer hours. |It should work for a minimum of 3hrs.
 
 ## Pair-wise Comparison Chart(PCC)
-**Objectives** |**User Friendly** |**Portable**| **Durability**| **Safety**| **Speed**| **Environment Friendly** |**TOTAL** 
+**Objectives** |**User Friendly** |**Portable**|**Safety**|**Sowing**|**Environment Friendly**|**TOTAL** 
 -|-|-|-|-|-|-|-
-**User Friendly** |**** |1 |0 |0 |0 |1 |2 
-**Portable** |0 |**** |0 |0 |0 |1 |2 
-**Durability** |1 |1 |**** |1 |1 |1 |5 
-**Safety** |1 |1 |0 |**** |0 |1 |3 
-**Speed** |1 |1 |0 |1 |**** |1 |4 
-**Environment Friendly** |0 |0 |0 |0 |0 |**** |0 
+**User Friendly**|**** |1 |0 |0 |0 |1 |2 
+**Portable**|0 |**** |0 |0 |0 |1 |2 
+**Durability**|1 |1 |**** |1 |1 |1 |5 
+**Safety**|1 |1 |0 |**** |0 |1 |3 
+**Sowing**|1 |1 |0 |1 |**** |1 |4 
+**Environment Friendly**|0 |0 |0 |0 |0 |**** |0 
 
 ## List of Design Objectives 
 
