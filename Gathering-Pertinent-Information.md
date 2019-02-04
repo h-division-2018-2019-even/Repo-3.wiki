@@ -10,8 +10,9 @@ Fig 1. Seed Sowing bot by Nevon Projects[1.]
 
 The above mentioned seed sowing bot by a research foundation Nevon Projects is a well designed, DIY product up for sale for the customers. It comes as a kit to assemble. The details of the product can be found in the below mentioned URL. 
 
-A briefing on working
-	The proposed robot uses four motors for running it in desired directions. A small bracket is used for pouring seeds. A funnel is setup to pour the seeds into the lower container. A shaft with gear like bucket teeth is used to pick up limited quantity of seeds and pour them on the ground steadily in proper quantity. The front of the robot consists of a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot consists of a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
+A briefing on working:
+	
+              The proposed robot uses four motors for running it in desired directions. A small bracket is used for pouring seeds. A funnel is setup to pour the seeds into the lower container. A shaft with gear like bucket teeth is used to pick up limited quantity of seeds and pour them on the ground steadily in proper quantity. The front of the robot consists of a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot consists of a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
 
 ![](https://cdn.instructables.com/FTD/YDM1/H5JVXA2L/FTDYDM1H5JVXA2L.LARGE.jpg)
 Fig 2. Seed Spreading Robot[2.] 
