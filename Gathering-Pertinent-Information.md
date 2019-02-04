@@ -2,7 +2,7 @@
 Agriculture is the major sector in the world that plays a vital role in developing the economy of a nation. Agro technology is the process of implementing the recent technologies to develop the crops that are being produced. This improves the efficiency of the crop.
 The need statement that we have chosen is Seed Sowing Bot. A seed sowing bot used in agriculture industry for sowing seeds in a farm. 
 
-Need for such a bot: Sowing seed in a farm is one of the most tedious and time consuming task for a farmer. To make this task easy and less time consuming, there is a need for an alternative. the advancements in agricultural technologies leads to a change in rural society that is much required in such a competing world. India, being a agriculture land has to look after its ancestral profession by motivating such developments by engineers. 
+Need for such a bot: Sowing seed in a farm is one of the most tedious and time consuming task for a farmer. To make this task easy and less time consuming, there is a need for an alternative. The advancements in agricultural technologies leads to a change in rural society that is much required in such a competing world. India, being a agriculture land has to look after its ancestral profession by motivating such developments by engineers. 
 There have been many attempts to make seed sowing a butter-smooth task for farmers by many problem solvers of the engineer's society. 
 Here are some of the  solutions: 
 ![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg)
