@@ -1,10 +1,10 @@
 # Case Study
 1. Need Statement: Seed Sowing Robot
 2. Designers: Team 3
-1) Aditya Anand - 816
-2) Abhishek Sawkar - 844
-3) Ajit Sakri - 854
-4) Aniketh Joshi - 862 
+              1. Aditya Anand - 816
+              2. Abhishek Sawkar - 844
+              3. Ajit Sakri - 854
+              4. Aniketh Joshi - 862 
 
 3. Client: KLE Tech
 4. Users: Farmers and Gardeners(Age Group: Adults)
