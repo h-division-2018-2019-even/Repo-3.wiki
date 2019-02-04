@@ -35,11 +35,11 @@
 ## Pair-wise Comparison Chart(PCC)
 **Objectives** |**User Friendly** | **Portable** | **Safety**| **Sowing**| **Environment Friendly** |**TOTAL** 
 -|-|-|-|-|-|-|-
-**User Friendly** |**** |1 |0 |0 |0 |1 |2 
-**Portable** |0 |**** |0 |0 |0 |1 |2 
-**Safety** |1 |1 |0 |**** |0 |1 |3 
-**Sowing** |1 |1 |0 |1 |**** |1 |4 
-**Environment Friendly** |0 |0 |0 |0 |0 |**** |0 
+**User Friendly** |**** |1 |0 |0 |1 |2 
+**Portable** |0 |**** |0 |0 |1 |2 
+**Safety** |1 |1 |**** |0 |1 |3 
+**Sowing** |1 |1 |1 |**** |1 |4 
+**Environment Friendly** |0 |0 |0 |0 |**** |0 
 
 ## List of Design Objectives 
 1. It should be user friendly.
