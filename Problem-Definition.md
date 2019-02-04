@@ -33,22 +33,21 @@
 4.It should work for seamlessly for longer hours. |It should work for a minimum of 3hrs.
 
 ## Pair-wise Comparison Chart(PCC)
-**Objectives** |**User Friendly** |**Portable**|**Safety**|**Sowing**|**Environment Friendly**|**TOTAL** 
+**Objectives** |**User Friendly** | **Portable** | **Safety**| **Sowing**| **Environment Friendly** |**TOTAL** 
 -|-|-|-|-|-|-|-
-**User Friendly**|**** |1 |0 |0 |0 |1 |2 
-**Portable**|0 |**** |0 |0 |0 |1 |2 
-**Durability**|1 |1 |**** |1 |1 |1 |5 
-**Safety**|1 |1 |0 |**** |0 |1 |3 
-**Sowing**|1 |1 |0 |1 |**** |1 |4 
-**Environment Friendly**|0 |0 |0 |0 |0 |**** |0 
+**User Friendly** |**** |1 |0 |0 |0 |1 |2 
+**Portable** |0 |**** |0 |0 |0 |1 |2 
+**Durability** |1 |1 |**** |1 |1 |1 |5 
+**Safety** |1 |1 |0 |**** |0 |1 |3 
+**Sowing** |1 |1 |0 |1 |**** |1 |4 
+**Environment Friendly** |0 |0 |0 |0 |0 |**** |0 
 
 ## List of Design Objectives 
 
 1. It should be user friendly.
 2. It should be easy to carry and light weight.
-3. It should be durable.
-4. It should not harm the users.
-5. It should be quick and agile.
+3. It should not harm the users.
+4. It should be sow properly.
 5. It should be environment friendly.
 
 ## Problem Statement 1.1
@@ -65,5 +64,5 @@ There is a need to build a seed sowing robot that is, user friendly, light weigh
 1. Excavation - 2 to 3 inches deep and 6 inches wide.
 2. Watering of seeds - Watering needs to be done.
 ## Problem Statement 1.3
-There is a need to build a seed sowing root that facilitates gardeners and farmers to sows seeds by excavating a little, covers the soil back on the seeds, waters them accordingly, is cost and user friendly and light weighted as well(less than 4 kgs), durable, safe and sustainable in farm land and garden, works seamlessly for a minimum of 3 hours.     
+There is a need to design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water them. The bot is user friendly, portable and light weight(less than 3kg), safe and shock proof. It should sow seeds with agility and is environment friendly. It should cost less than Rs.4000 and works at a stretch for 3 hours.     
 
