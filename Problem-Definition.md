@@ -31,7 +31,7 @@
 4. Machine must be able to work in any type of land.
 
 ## Pair-wise Comparision Chart(PCC)
-**Objectives** |**USER FRIENDLY** |**PORTABLE**| **DURABILITY**| **SAFETY**| **SPEED**| **Environment Friendly** |**TOTAL** 
+**Objectives** |**User Friendly** |**Portable**| **Durability**| **Safety**| **Speed**| **Environment Friendly** |**TOTAL** 
 -|-|-|-|-|-|-|-
 **User Friendly** |**** |1 |0 |0 |0 |1 |2 
 **Portable** |0 |**** |0 |0 |0 |1 |2 
