@@ -9,17 +9,17 @@
 3. Client: KLE Tech
 4. Users: Farmers and Gardeners(Age Group: Adults)
 
-**Questions such as..**|**This Question helps the designer to.**
--|-
-1.Where is the machine used(garden or farm)?                                                                       
-2.Which age group of persons should be able to use it?|Client’s objective
-3.What are the other additional features expected?
-1.what should be the dimensions of machine ?
-2.what should be the weight of machine?|Constraints
-3.what should be the cost of machine?
-4.How many hours should it work in one charge?
-1.Should it be more interactive with user ?|Functions
-2.Should it water the soul after sowing the seeds?
+**Questions such as..**|**Answers**|**This Question helps the designer to.**
+-|-|-
+1.Where is the machine used(garden or farm)?|Both|Client’s objective                                                                       
+2.Which age group of persons should be able to use it?|15 and above
+3.What are the other additional features expected?|Moisture Detection
+1.what should be the dimensions of machine ?|1.5*1.5'*1.5 feet|Constraints
+2.what should be the weight of machine?|3kg
+3.what should be the cost of machine?|4000 rs
+4.How many hours should it work in one charge?|3 Hours
+1.Should it be more interactive with user ?|Yes|Functions
+2.Should it water the soil after sowing the seeds?|Yes
 
 **Observations from Lit.Survey**|**Requirements**
 -|-
