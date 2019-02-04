@@ -33,11 +33,12 @@
 4.It should work for seamlessly for longer hours. |It should work for a minimum of 3hrs.
 
 ## Pair-wise Comparison Chart(PCC)
-**Objectives** |**User Friendly** | **Portable** | **Safety**| **Sowing**| **Environment Friendly** |**TOTAL** 
--|-|-|-|-|-|-|-
-**User Friendly** |**** |1 |0 |0 |1 |2 
-**Portable** |0 |**** |0 |0 |1 |2 
-**Safety** |1 |1 |**** |0 |1 |3 
+
+**Objectives** |**User Friendly** | **Portable** | **Safety**| **Sowing** | **Environment Friendly** |**TOTAL** 
+|-|-|-|-|-|-|-|
+|**User Friendly** |**** |1 |0 |1 |1 |3 
+**Portable** |1 |**** |0 |0 |1 |2 
+**Safety** |0 |1 |**** |0 |1 |2 
 **Sowing** |1 |1 |1 |**** |1 |4 
 **Environment Friendly** |0 |0 |0 |0 |**** |0 
 
