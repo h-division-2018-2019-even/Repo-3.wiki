@@ -7,6 +7,7 @@ There have been many attempts to make seed sowing a butter-smooth task for farme
 Here are some of the  solutions: 
 ![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg)
 Fig 1. Seed Sowing bot by Nevon Projects[1.]
+
 The above mentioned seed sowing bot by a research foundation Nevon Projects is a well designed, DIY product up for sale for the customers. It comes as a kit to assemble. The details of the product can be found in the below mentioned URL. 
 
 A briefing on working
@@ -14,6 +15,7 @@ A briefing on working
 
 ![](https://cdn.instructables.com/FTD/YDM1/H5JVXA2L/FTDYDM1H5JVXA2L.LARGE.jpg)
 Fig 2. Seed Spreading Robot[2.] 
+
 The above mentioned seed spreading robot is an advanced, rugged agrobot.  
 It is a DIY project(the component used are mentioned below). The absence of such a machine was being missed among all the other lawn maintenance machines and tools. The machine has treads instead of wheels . 
 
