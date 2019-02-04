@@ -17,9 +17,9 @@
 1.what should be the dimensions of machine ?|1.5ft*1.5ft*1ft(length*width*height)|Constraints
 2.what should be the weight of machine?|3kg
 3.what should be the cost of machine?|4000 rs
-1.How many hours should it work in one charge?|3 Hours
-2.What should be the excavation depth and width?|2 to 3 inches deep and 6 inches wide|Functions
-3.Should it water the soil after sowing the seeds?||Yes
+4.How many hours should it work in one charge?|3 Hours
+1.What should be the excavation depth and width?|2 to 3 inches deep and 6 inches wide|Functions
+2.Should it water the soil after sowing the seeds?||Yes
 
 **Observations from Lit.Survey**|**Requirements**
 -|-
@@ -58,7 +58,8 @@ There is a need to build a user friendly, light weight and portable, durable, sa
 There is a need to build a seed sowing robot that is, user friendly, light weight and portable, durable, safe, quick and environment friendly, which costs less than Rs.4000 and works for 3 hours at minimum. 
 
 ## List of functions
-1. Excavation - 2 to 3 inches deep
+1. Excavation - 2 to 3 inches deep and 6 inches wide.
+2. Watering of seeds - Watering needs to be done.
 ## Problem Statement 1.3
 There is a need to build a seed sowing root that facilitates gardeners and farmers to sows seeds by excavating a little, covers the soil back on the seeds, waters them accordingly, is cost and user friendly and light weighted as well(less than 4 kgs), durable, safe and sustainable in farm land and garden, works seamlessly for a minimum of 3 hours.     
 
