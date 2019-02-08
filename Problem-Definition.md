@@ -64,5 +64,5 @@ There is a need to build a seed sowing robot that is, user friendly, light weigh
 2. Watering of seeds - Watering needs to be done.
 
 ## Problem Statement 1.3
-There is a need to design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water them. The bot is user friendly, portable, light weight(less than 3kg), safe and shock-proof. It should sow seeds with agility. It should cost less than Rs.4000 and work at a stretch for 3 hours.     
+Design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water them. The bot is user friendly, portable and light weight(less than 3kg). It must be safe and shock-proof. It should sow seeds with agility. It should cost less than Rs.4000 and work at a stretch for 3 hours.     
 
