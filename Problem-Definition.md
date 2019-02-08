@@ -36,9 +36,9 @@
 
 **Objectives** |**User Friendly** | **Portable** | **Safety**| **Sowing** |**TOTAL** 
 |-|-|-|-|-|-|
-|**User Friendly** |**** |1 |0 |1 |2 | 
+|**User Friendly** |**** |1 |0 |1 |2  
 **Portable** |1 |**** |0 |0 |2 
-**Safety** |0 |1 |**** |0 |2 
+**Safety** |0 |1 |**** |0 |1 
 **Sowing** |1 |1 |1 |**** |3 
  
 
