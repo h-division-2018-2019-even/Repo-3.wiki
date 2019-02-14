@@ -2,7 +2,7 @@
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Black%20Box%202.jpg)
 
 ## Glass Box
-![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Presentation1.jpg)
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Slide1.JPG)
 
 ## Functional Tree
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree.png)
