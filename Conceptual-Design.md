@@ -35,7 +35,7 @@
 |Watering|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW_74MtYa1gUNbjV0PXe69jOFwS-CXB9IH8V2E54ZmB4X_57ZHow) Sprinkler Attachment| ![](http://www.nux3.co.uk/image/cache/data/category_14/Zcx%20Gardening%20Watering%20Can%20Watering%20Can%20Automatic%20Pneumatic%20Household%20Water%20Sprinkler%20Pressure%20Disinfection%20Sprayer%20B07GMFZLJK-500x500-product_popup.jpg) Water Sprinkler and Can|
 |Ploughing Attachment|![](http://img.findpatent.ru/1159/11594297-o.jpg) Spiked wheel|![](https://images-na.ssl-images-amazon.com/images/I/619JavEC-oL._SX355_.jpg) Plough| ![](http://www.johnnyproducts.com/images/CycleCountry/img_0300.jpg) Plow Mount|
 |Communication Method |![](https://cdn.instructables.com/FL1/PEVS/ILGVEBN6/FL1PEVSILGVEBN6.SMALL.jpg?auto=webp) WI-FI Module|![](https://hallroad.org/images/detailed/9/BK3231_SPP-C_Arduino_Bluetooth_Module_Replace_HC06_And_HC05_Module.jpg) Bluetooth Module|![](https://cdn.sparkfun.com//assets/parts/9/6/1/3/12795-00.jpg) Wires|
-|Indicating Method |
+|Indicating Method | ![](https://images-na.ssl-images-amazon.com/images/I/61byqiTCAWL._SL1500_.jpg)            LED| ![](https://i.ebayimg.com/images/g/3~oAAOSwYHxWNTOx/s-l300.jpg) Buzzer| ![](https://5.imimg.com/data5/NL/IS/MY-651239/8x1-lcd-display-modules-500x500.jpg) Screen|
 
 
 ## Design Concepts
