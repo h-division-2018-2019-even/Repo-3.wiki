@@ -42,6 +42,8 @@ Comparing the score from the PUGH chart. Design 4 is the most suitable Design fo
 
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Design%20Concept%204.jpg?raw=true)
 
+## Clustering of functions to form sub-systems
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Clustering%20of%20subsystems.png)
 
 
 
