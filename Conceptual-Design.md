@@ -22,9 +22,8 @@
 ||6. The system’s plough/excavating attachment covers the soil.|
 ||7. The system’s watering attachment waters the soil.|
 ||8. Steps 3,4,5 & 6 are repeated in order complete the task of seed sowing, till there is power supply to the system|
-|||
-|4. The user stops the power supply.|9. The system stops working|
-
+||9. The system stops working|
+|4. The user stops the power supply.|
 ## Morphological Chart
 
 |Functions|Method 1|Method 2|Method 3|
