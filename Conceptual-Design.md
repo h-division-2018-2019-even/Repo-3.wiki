@@ -5,7 +5,6 @@
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Slide1.JPG)
 
 ## Functional Tree
-![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree.doc)
 
 
 ## User System Interaction
