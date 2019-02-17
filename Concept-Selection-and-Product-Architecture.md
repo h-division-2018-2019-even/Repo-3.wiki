@@ -9,7 +9,7 @@
 ## PUGH Chart
 |Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|-|
-|User Friendly|8|-|Datum|+|+|
+|User Friendly|8|-|Datum|-|+|
 |Portable|6|0|Datum|-|+|
 |Safety|6|0|Datum|-|+|
 |Sowing (Ploughing and Seed dropping/planting)|9|+|Datum|-|+|
