@@ -12,8 +12,7 @@
 |User Friendly|8|-|Datum|+|+|
 |Portable|6|0|Datum|-|+|
 |Safety|6|0|Datum|-|+|
-|Sowing 
-(Ploughing and Seed dropping/planting)|9|+|Datum|-|+|
+|Sowing (Ploughing and Seed dropping/planting)|9|+|Datum|-|+|
 |+ Score|-|9|0|8|29|
 |- Score|-|8|0|21|0|
 |Total|-|1|0|-13|29|
