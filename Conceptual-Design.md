@@ -39,5 +39,19 @@
 
 
 ## Design Concepts
+Design Concept 1: A simple design with a triangular plough attachment at the front. The seeds are dropped by the wheel inside the container with a delay w.r.t to ploughing. 
 
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Design%20Concept%201.jpg)  
+
+Design Concept 2: A two-wheel ploughing and seed dropping mechanism will be followed in this design. The seed container and water tank will programmed with a delay mechanism.
+
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Design%20Concept%202.jpg) 
+
+Design Concept 3: A tricky design which has a revolving disc plough attached at the top, a seed spreader and a small water sprinkler. 
+
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Design%20Concept%203.jpg)
+
+Design Concept 4: A design that is derived from the existing projects and modified. A conveyor belt will be attached to the seed container to drop the seeds one by one swiftly. A water sprinkler is used. The ploughing attachment is behind the behind wheels, which makes it easy and definite to plough.
+
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Design%20Concept%204.jpg) 
 
