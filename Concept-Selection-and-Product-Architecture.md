@@ -21,7 +21,7 @@
 
 |Design|Objective|Score Given|Justification|
 |-|-|-|-|
-| |User Friendly|-|As it include complicated  displacement mechanism( Treads).|
+| |User Friendly|-|As it includes complicated  displacement mechanism( Treads).|
 |1|Portable|0|As it is as Potable as the Datum.|
 | |Safety|0|As User can not touch any moving part It is as safe as Datum.|
 | |Sowing|+|As it has a simpler Ploughing and Seed dropping mechanism compared to that of Datum’s.|
