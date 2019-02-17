@@ -45,6 +45,14 @@ Comparing the score from the PUGH chart. Design 4 is the most suitable Design fo
 ## Clustering of functions to form sub-systems
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Clustering%20of%20subsystems%202.png)
 
+## Functional Tree vs Component Hierarchy
+Functional Tree
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree.png)
+
+Component Hierarchy
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Component%20Hierarchy.png)
+
+
 
 
 
