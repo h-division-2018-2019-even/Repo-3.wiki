@@ -10,18 +10,19 @@
 ## User System Interaction
 |USER|SYSTEM|
 |-|-|
-|1. The user inputs the seeds into the seed bucket.|.|
-|2. The user inputs water into the tank.|.|
-|3. The user connects it to a power supply|.|
-|.|1. The system starts and moves.|
-|.|2. The system checks for obstacles while moving|
-|.|3. If there is/are obstacle(s) the system stops and alerts the user.|
-|4. The user removes the object and re-places the bot in its path.|.|
-|.|4.The system’s plough/excavating attachment starts and excavates.|
-|.|5. The system’s seed container goes on dropping seeds. |
-|.|6. The system’s plough/excavating attachment covers the soil.|
-|.|7. The system’s watering attachment waters the soil.|
-|.|8. Steps 3,4,5 & 6 are repeated in order complete the task of seed sowing, till there is power supply to the system|
+|1. The user inputs the seeds into the seed bucket.||
+|2. The user inputs water into the tank.||
+|3. The user connects it to a power supply||
+||1. The system starts and moves.|
+||2. The system checks for obstacles while moving|
+||3. If there is/are obstacle(s) the system stops and alerts the user.|
+|4. The user removes the object and re-places the bot in its path.||
+||4.The system’s plough/excavating attachment starts and excavates.|
+||5. The system’s seed container goes on dropping seeds. |
+||6. The system’s plough/excavating attachment covers the soil.|
+||7. The system’s watering attachment waters the soil.|
+||8. Steps 3,4,5 & 6 are repeated in order complete the task of seed sowing, till there is power supply to the system|
+|||
 |4. The user stops the power supply.|9. The system stops working|
 
 ## Morphological Chart
