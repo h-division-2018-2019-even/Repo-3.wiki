@@ -61,23 +61,32 @@ Comparing the score from the PUGH chart. Design 4 is the most suitable Design fo
 ||Subsystem-1|||
 |:---|:---|:---|:---|
 ||Subsystem-2|Subsystem-3|Subsystem-4|
-|Energy Interaction|No|No|NO|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|No|Yes|No|
-|Spatial Interaction|No|No|NO|
+|Energy Interaction|No|No|No|
+|Data Interaction|No|No|No|
+|Material Interaction|No|Yes|Yes|
+|Spatial Interaction|No|No|No|
+
+### EXPLANATION - 
+Sub-system 1 shares material with sub-system 3 and 4 in form of seeds and water. 
 
 ||Subsystem-2|||
 |:---|:---|:---|:---|
 ||Subsystem-1|Subsystem-3|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
+|Energy Interaction|No|Yes|Yes|
+|Data Interaction|No|Yes|Yes|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|NO|
+
+### EXPLANATION - 
+Sub-system 2 shares data and energy with sub system 3 and 4.
 
 ||Subsystem-3|||
 |:---|:---|:---|:---|
 ||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
+|Energy Interaction|No|Yes|No|
+|Data Interaction|No|Yes|Yes|
 |Material Interaction|Yes|No|No|
 |Spatial Interaction|No|No|NO|
+
+### EXPLANATION - 
+Sub system 3 shares energy and data with sub system 2. It receives material with sub system 1. It shares data with sub system 4.
