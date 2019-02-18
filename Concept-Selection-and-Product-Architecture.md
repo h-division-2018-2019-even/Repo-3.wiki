@@ -89,4 +89,4 @@ Sub-system 2 shares data and energy with sub system 3 and 4.
 |Spatial Interaction|No|No|NO|
 
 ### EXPLANATION - 
-Sub system 3 shares energy and data with sub system 2. It receives material with sub system 1. It shares data with sub system 4.
+Sub system 3 shares energy and data with sub system 2. It receives material from sub system 1. It shares data with sub system 4.
