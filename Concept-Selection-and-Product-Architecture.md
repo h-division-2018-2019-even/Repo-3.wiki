@@ -47,12 +47,11 @@ Comparing the score from the PUGH chart. Design 4 is the most suitable Design fo
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Slide1.JPG)
 
 ## Clustering of functions into sub-systems in functional tree
-![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Clustering%20of%20sub-systems.png)
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree%20Newest.jpg)
 
 ## Functional Tree vs Component Hierarchy
 ### Functional Tree
-![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree.png)
-
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree%20Newest.jpg)
 ### Component Hierarchy
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Component%20Hierarchy.png)
 
