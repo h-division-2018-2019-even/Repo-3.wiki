@@ -53,8 +53,7 @@ Comparing the score from the PUGH chart. Design 4 is the most suitable Design fo
 ### Functional Tree
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Functional%20Tree%20Newest.jpg)
 ### Component Hierarchy
-![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Component%20Hierarchy.png)
-
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Component%20Hierarchy.jpg)
 ## System Interaction details table
 
 ||Subsystem-1|||
