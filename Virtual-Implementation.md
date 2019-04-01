@@ -24,4 +24,4 @@ Circuit Diagram:
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Ckt%20Diagram%20P%26W.jpg)
 
 Bill of Materials:
-
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/BOM%20P%26W.jpg)
