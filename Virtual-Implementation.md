@@ -4,3 +4,12 @@ The seed sowing bot to be prototyped is divided into 3 Subsystems.
 3. Ploughing and Watering.
 
 ### Obstacle Detection and Movement
+
+Flowchart: 
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/OB%26M%20Flowchart.jpg)
+
+Circuit Diagram: 
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/OD%20%26%20MMT%20Ckt%20Diagram.jpg)
+
+Bill of Materials: 
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/BOM.jpg)
