@@ -13,3 +13,15 @@ Circuit Diagram:
 
 Bill of Materials: 
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/BOM.jpg)
+
+
+### Ploughing and Watering
+Flowchart: 
+
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/FLowchart%20P%26W.jpg)
+
+Circuit Diagram:
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/Ckt%20Diagram%20P%26W.jpg)
+
+Bill of Materials:
+
