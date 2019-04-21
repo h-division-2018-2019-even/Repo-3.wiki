@@ -1,5 +1,6 @@
 ## Subsystem Name: Movement and Obstacle Detection
 ## Fabrication Plan:
+The fabrication of this subsystem was done using a foam sheet(10mm thick) as the base and 4 wheels were clamped to it. A ultrasonic sensor 
 ## Interaction aspect details: 
 
 The data of this subsystem is used also in the other twp sub-systems. If there is any obstacle found then there is no functioning of any part of the full system. i.e, the system halts. 
