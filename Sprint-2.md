@@ -4,3 +4,8 @@ The fabrication of this subsystem involved a conveyor mechanism. A 12V DC Motor 
 
 ### Program Code: 
 [Seed Disposal Code](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/SDS.ino)  
+
+### 3-D Model
+
+![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/seed%20sowing.JPG)
+
