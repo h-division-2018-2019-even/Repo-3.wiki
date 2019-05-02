@@ -13,9 +13,6 @@ The data of this subsystem is also used by the other two sub-systems. If there i
       
                                US Sensor
 
-![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/roller.JPG)
-
-                                ROLLER
 
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/wheel.JPG)
 
