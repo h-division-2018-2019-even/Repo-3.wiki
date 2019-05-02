@@ -11,7 +11,7 @@ The data of this subsystem is also used by the other two sub-systems. If there i
 
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/UV%20sensor.JPG)
       
-                               UV Sensor
+                               US Sensor
 
 ![](https://github.com/h-division-2018-2019-even/Repo-3/blob/master/roller.JPG)
 
